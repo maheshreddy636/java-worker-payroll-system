@@ -18,3 +18,13 @@ java WorkersApp
 | 3 · Exit | Close the program | |
 
 The salaried exercise collects actual hours, but the fixed weekly amount is independent of those hours. These are the two pay rules used in this coursework example.
+
+## Input and verification
+
+Enter each answer on its own line. Rates accept decimal points. A blank name, invalid rate, or invalid day/hour count returns you to the menu. An unfinished record is discarded if input ends. The daily calculation multiplies before rounding, so a rate of 0.335 for three days displays $1.01.
+
+After compiling, run the menu checks with Python 3.
+
+```sh
+python -m unittest discover -s tests -v
+```
